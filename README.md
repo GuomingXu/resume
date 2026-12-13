@@ -12,6 +12,7 @@ Reflections on my experiences, explorations in design, and thoughts on how techn
 
 - [What AI is change for designers](Writing/What%20AI%20is%20change%20for%20designers.md)
 - [Is design overrated](Writing/Is%20design%20overrated.md)
+- [Where do designers go when anyone can build?](Writing/Where%20do%20designers%20go%20when%20anyone%20can%20build.md)
 
 ## Playground
 A space to build applications with AI, explore ideas, learn new skills, and see how they work in practice.
